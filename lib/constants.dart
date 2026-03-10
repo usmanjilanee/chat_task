@@ -1,0 +1,3 @@
+const API_KEY="199841162163933";
+const API_SECRET="JpEi8c7Sr4QGdnMOBsBCC61nZO4";
+const CLOUD_NAME="dveqwgvfi";
